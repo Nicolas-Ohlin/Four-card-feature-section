@@ -25,7 +25,7 @@ This is my solution to the [Four card feature section challenge on Frontend Ment
 ### Links
 
 - Solution URL: [Repo URL]( https://github.com/Nicolas-Ohlin/Four-card-feature-section.git)
-- Live Site URL: [Live URL](https://nicolas-ohlin.github.io/recipe-page-main/m)
+- Live Site URL: [Live URL](https://nicolas-ohlin.github.io/Four-card-feature-section)
 
 ## My process
 - Analyse the page structure
