@@ -1,4 +1,4 @@
-# Frontend Mentor - Recipe page solution
+# Frontend Mentor - Four card feature section
 ## Table of contents
 
 - [Overview](#overview)
@@ -15,16 +15,16 @@
 
 ## Overview
 
-This is my solution to the [Recipe page challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/recipe-page-KiTsR8QQKm). Frontend Mentor challenges help me improve my coding skills by building realistic projects. 
+This is my solution to the [Four card feature section challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/recipe-page-KiTsR8QQKm). Frontend Mentor challenges help me improve my coding skills by building realistic projects. 
 
 
 ### Screenshot
 
-![](./Screenshots/screenshot_mobile.jpeg)
+![](./Screenshot/Macbook-Air-127.0.0.1%20(3).png)
 
 ### Links
 
-- Solution URL: [Repo URL](https://github.com/Nicolas-Ohlin/recipe-page-main)
+- Solution URL: [Repo URL]( https://github.com/Nicolas-Ohlin/Four-card-feature-section.git)
 - Live Site URL: [Live URL](https://nicolas-ohlin.github.io/recipe-page-main/m)
 
 ## My process
